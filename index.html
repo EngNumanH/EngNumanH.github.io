@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 
 <html lang="en">
-<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
-<meta charset="utf-8"/>
+<head><meta content="Made with AI" name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#071321" name="theme-color"/>
 <meta content="Numan Haqqani — Mechanical Engineer focused on engineering design, advanced manufacturing, automation and offshore technology." name="description"/>
@@ -96,9 +96,9 @@
     .carousel-controls{display:flex;gap:8px}
     .icon-btn{width:37px;height:37px;border:1px solid var(--line);border-radius:50%;background:#0c2238;color:var(--cyan);cursor:pointer}
     .icon-btn:hover{background:var(--cyan);color:#031321}
-    .research-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .research-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
     .research-card{padding:18px;min-height:230px;display:flex;flex-direction:column}
-    .research-cover{height:105px;border:1px dashed rgba(38,215,239,.38);border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:.8rem;text-align:center;margin-bottom:15px;background:rgba(38,215,239,.04)}
+    .research-cover{height:160px;overflow:hidden;border:1px dashed rgba(38,215,239,.38);border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:.8rem;text-align:center;margin-bottom:15px;background:rgba(38,215,239,.04)}
     .research-card h3{font-size:1rem;margin:0 0 7px}
     .research-card p{font-size:.82rem;color:var(--muted);margin:0}
     .research-card a{margin-top:auto;padding-top:14px;color:var(--cyan);font-size:.82rem;font-weight:750}
@@ -153,8 +153,12 @@
       .patent-feature,.contact-panel{grid-template-columns:1fr;padding:21px}.timeline{grid-template-columns:1fr;gap:12px;margin-left:8px}.timeline:before{top:18px;bottom:18px;left:10px;right:auto;width:2px;height:auto}.timeline-card{padding:0 0 0 35px}.timeline-dot{top:22px;left:0}.skills-grid,.cert-grid,.education-grid{grid-template-columns:1fr}
     }
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-  </style>
-</head>
+  
+.research-cover img{width:100%;height:100%;object-fit:cover;border-radius:11px}
+@media(max-width:900px){.research-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.research-grid{grid-template-columns:1fr}}
+</style>
+</meta></head>
 <body>
 <header class="topbar">
 <div class="container nav">
@@ -227,13 +231,8 @@
 <section class="section" id="research" style="background:rgba(4,15,27,.42)">
 <div class="container">
 <div class="section-head reveal"><div><div class="eyebrow">Research &amp; intellectual property</div><h2>Research <span class="accent">and Innovation</span></h2></div><p class="section-intro">Research contributions and innovation work complement my practical engineering experience.</p></div>
-<div id="publications"><div class="group-heading"><div><h3>Selected Publications</h3><p>Four publication slots — insert exact titles, authors, publication venues and links.</p></div><span class="company-pill">4 PUBLICATIONS</span></div>
-<div class="research-grid">
-<article class="research-card surface"><div class="research-cover">Publication cover / research image 01</div><h3>MH370 — Springer Book Chapter</h3><p>Insert the exact chapter title, author order, book details and DOI or publisher link.</p><a class="placeholder-link" href="#">Add publication link ↗</a></article>
-<article class="research-card surface"><div class="research-cover">Publication cover / research image 02</div><h3>Oil Palm Drones &amp; Rovers</h3><p>Insert the exact chapter or paper title, co-authors, publication details and your contribution.</p><a class="placeholder-link" href="#">Add publication link ↗</a></article>
-<article class="research-card surface"><div class="research-cover">Publication cover / research image 03</div><h3>Publication 03 — Add title</h3><p>Replace this placeholder with the verified title, abstract summary, venue and year.</p><a class="placeholder-link" href="#">Add publication link ↗</a></article>
-<article class="research-card surface"><div class="research-cover">Publication cover / research image 04</div><h3>Publication 04 — Add title</h3><p>Replace this placeholder with the verified title, abstract summary, venue and year.</p><a class="placeholder-link" href="#">Add publication link ↗</a></article>
-</div>
+<div id="publications"><div class="group-heading"><div><h3>Selected Publications</h3><p>Five research publications covering agricultural automation, aviation, renewable energy and offshore systems.</p></div><span class="company-pill">5 PUBLICATIONS</span></div>
+<div class="research-grid"><article class="research-card surface"><div class="research-cover"><img alt="Cover image for Automation and Mechanization of Oil Palm Harvesting Using Drones and Rovers" loading="lazy" src="images/Publication 1.jpg"/></div><h3>Automation and Mechanization of Oil Palm Harvesting Using Drones and Rovers</h3><p>Publication 1</p><a href="https://link.springer.com/chapter/10.1007/978-981-95-6148-3_12" rel="noopener noreferrer" target="_blank">View publication ↗</a></article><article class="research-card surface"><div class="research-cover"><img alt="Cover image for Unraveling the Mystery: A Comprehensive Investigation into the Disappearance of Malaysia Airlines Flight MH370" loading="lazy" src="images/Publication 2.jpg"/></div><h3>Unraveling the Mystery: A Comprehensive Investigation into the Disappearance of Malaysia Airlines Flight MH370</h3><p>Publication 2</p><a href="https://link.springer.com/chapter/10.1007/978-981-95-4161-4_1" rel="noopener noreferrer" target="_blank">View publication ↗</a></article><article class="research-card surface"><div class="research-cover"><img alt="Cover image for Integration of Solar Panels into an Unmanned VTOL Aircraft for Oil Palm Plantation" loading="lazy" src="images/Publication 3.jpg"/></div><h3>Integration of Solar Panels into an Unmanned VTOL Aircraft for Oil Palm Plantation</h3><p>Publication 3</p><a href="https://link.springer.com/chapter/10.1007/978-3-032-26038-3_11" rel="noopener noreferrer" target="_blank">View publication ↗</a></article><article class="research-card surface"><div class="research-cover"><img alt="Cover image for Design Optimization for Horizontal Axis Wind Turbine Blades" loading="lazy" src="images/Publication 4.jpg"/></div><h3>Design Optimization for Horizontal Axis Wind Turbine Blades</h3><p>Publication 4</p><a href="https://www.researchgate.net/publication/391069684_Design_Optimization_for_Horizontal_Axis_Wind_Turbine_Blades" rel="noopener noreferrer" target="_blank">View publication ↗</a></article><article class="research-card surface"><div class="research-cover"><img alt="Cover image for Design of an Integrated Offshore Farm with Renewable Energy Technologies" loading="lazy" src="images/Publication 5.jpg"/></div><h3>Design of an Integrated Offshore Farm with Renewable Energy Technologies</h3><p>Publication 5</p><a href="https://www.iaras.org/caijres/design-of-an-integrated-offshore-farm-with-renewable-energy-technologies" rel="noopener noreferrer" target="_blank">View publication ↗</a></article></div>
 </div>
 <div class="surface patent-feature" id="patent" style="margin-top:28px">
 <div class="patent-visual">Patent drawing / invention image<br/><small>Replace with approved patent illustration</small></div>
